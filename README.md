@@ -4,6 +4,21 @@ Built by `city in the sky`.
 
 This Apify Actor turns public company websites into structured lead briefs and personalized outbound drafts. It is designed for sales teams, agencies, founders, and operators who need quick pre-call research without logging into private systems or scraping personal contact data.
 
+## Source-Available, Not Free Resale
+
+This repository is public for evaluation, platform review, and portfolio proof. It is not free open-source software and it does not grant a commercial reuse license.
+
+See [`LICENSE.md`](LICENSE.md). You may view the code and samples to evaluate the workflow, but you may not copy, host, resell, monetize, or use it commercially without written permission.
+
+The paid product is the managed result:
+
+- capped public website extraction;
+- model-backed lead brief generation;
+- CSV and Markdown delivery;
+- quality review and light revisions;
+- custom offer context, tone, and buyer targeting;
+- optional private deployment or commercial license.
+
 ## What It Generates
 
 - Company summary from public website text
@@ -94,6 +109,11 @@ Suggested starter pricing:
 - Apify Store pay-per-event: USD 0.05-0.20 per generated lead brief after testing cost and quality.
 - Manual service: USD 9-29 for 10 public website briefs, delivered as CSV/Markdown.
 - Upsell: USD 49-99 for a cleaned lead list plus rewritten outbound sequence.
+
+Operational notes:
+
+- [`DIRECT-ORDERS.md`](DIRECT-ORDERS.md) describes the no-card, crypto-first manual order route.
+- [`APIFY-CREATOR-REQUEST.md`](APIFY-CREATOR-REQUEST.md) records the Apify publishing request and next checks.
 
 ## Safety Boundaries
 

@@ -2,6 +2,7 @@
   "name": "website-lead-brief-actor",
   "version": "0.1.0",
   "private": true,
+  "license": "UNLICENSED",
   "type": "module",
   "description": "Apify Actor that turns public websites into lead briefs and personalized outreach drafts.",
   "scripts": {
