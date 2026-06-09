@@ -34,6 +34,14 @@ Apify Store:
 - raise toward USD 0.10-0.20 if output quality is strong;
 - charge only after one website succeeds.
 
+Recommended Apify event:
+
+```text
+apify-default-dataset-item
+```
+
+Use the synthetic default dataset item event first because this Actor writes one dataset item per successful website. The custom `lead-brief-generated` event is available in code only for later manual PPE setups.
+
 Manual starter offer:
 
 - USD 9 for 10 lead briefs;

@@ -81,7 +81,8 @@ See [`examples/model-backed-sample.md`](examples/model-backed-sample.md) for a s
 
 This Actor is a practical pay-per-result tool:
 
-- one paid event per successfully processed website;
+- one dataset item per successfully processed website;
+- simple pay-per-event setup with Apify's `apify-default-dataset-item`;
 - capped public text extraction;
 - no account login;
 - no private pages;

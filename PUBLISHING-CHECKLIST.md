@@ -34,13 +34,21 @@ MAX_OUTPUT_TOKENS=1400
 
 ## Monetization Setup
 
-- Use one pay-per-event event for each successful website:
+- Preferred first setup: use Apify's synthetic pay-per-event for default dataset items:
+
+```text
+apify-default-dataset-item
+```
+
+This charges one event for each successful website result written with `Actor.pushData`.
+
+- Optional custom setup: use one explicit pay-per-event event for each successful website:
 
 ```text
 lead-brief-generated
 ```
 
-- Enable `ENABLE_PPE_CHARGE=true` only after Apify monetization is configured.
+- Enable `ENABLE_PPE_CHARGE=true` only if the custom event is configured. Do not enable both the synthetic dataset event and the custom event at the same time, or buyers may be charged twice.
 - Start at USD 0.05 per event for the first public test.
 - Increase only after sample outputs are strong.
 

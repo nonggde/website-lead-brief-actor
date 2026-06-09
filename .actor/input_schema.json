@@ -8,6 +8,8 @@
       "type": "array",
       "description": "Public company, product, or agency website URLs. Do not use private pages, account pages, or customer data.",
       "editor": "requestListSources",
+      "minItems": 1,
+      "maxItems": 25,
       "prefill": [
         {
           "url": "https://example.com"
@@ -19,14 +21,16 @@
       "type": "string",
       "description": "The service, product, or agency offer you want to pitch. Keep it public and non-sensitive.",
       "editor": "textarea",
-      "default": "We help B2B teams turn public website research into clear lead briefs and personalized outbound drafts."
+      "default": "We help B2B teams turn public website research into clear lead briefs and personalized outbound drafts.",
+      "maxLength": 2000
     },
     "targetBuyer": {
       "title": "Target buyer",
       "type": "string",
       "description": "Who you want the message to speak to.",
       "editor": "textfield",
-      "prefill": "founder, marketer, or growth lead"
+      "prefill": "founder, marketer, or growth lead",
+      "maxLength": 200
     },
     "tone": {
       "title": "Tone",
