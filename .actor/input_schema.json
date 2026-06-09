@@ -1,0 +1,76 @@
+{
+  "title": "Website Lead Brief + Outreach Generator",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {
+      "title": "Website URLs",
+      "type": "array",
+      "description": "Public company, product, or agency website URLs. Do not use private pages, account pages, or customer data.",
+      "editor": "requestListSources",
+      "prefill": [
+        {
+          "url": "https://example.com"
+        }
+      ]
+    },
+    "offerDescription": {
+      "title": "Your offer",
+      "type": "string",
+      "description": "The service, product, or agency offer you want to pitch. Keep it public and non-sensitive.",
+      "editor": "textarea",
+      "default": "We help B2B teams turn public website research into clear lead briefs and personalized outbound drafts."
+    },
+    "targetBuyer": {
+      "title": "Target buyer",
+      "type": "string",
+      "description": "Who you want the message to speak to.",
+      "editor": "textfield",
+      "prefill": "founder, marketer, or growth lead"
+    },
+    "tone": {
+      "title": "Tone",
+      "type": "string",
+      "description": "Writing style for the outreach draft.",
+      "editor": "select",
+      "default": "concise",
+      "enum": ["concise", "friendly", "direct", "consultative"],
+      "enumTitles": ["Concise", "Friendly", "Direct", "Consultative"]
+    },
+    "language": {
+      "title": "Language",
+      "type": "string",
+      "description": "Output language.",
+      "editor": "select",
+      "default": "English",
+      "enum": ["English", "Spanish", "French", "German"],
+      "enumTitles": ["English", "Spanish", "French", "German"]
+    },
+    "maxPagesPerSite": {
+      "title": "Max pages per site",
+      "type": "integer",
+      "description": "Homepage plus prioritized internal pages such as About, Product, Services, Pricing, or Customers.",
+      "editor": "number",
+      "default": 3,
+      "minimum": 1,
+      "maximum": 5
+    },
+    "maxCharsPerSite": {
+      "title": "Max extracted characters per site",
+      "type": "integer",
+      "description": "Caps text sent into the model for each website.",
+      "editor": "number",
+      "default": 14000,
+      "minimum": 4000,
+      "maximum": 24000
+    },
+    "includeFollowUp": {
+      "title": "Include follow-up email",
+      "type": "boolean",
+      "description": "Generate a short follow-up email in addition to the first cold email.",
+      "editor": "checkbox",
+      "default": true
+    }
+  },
+  "required": ["startUrls"]
+}

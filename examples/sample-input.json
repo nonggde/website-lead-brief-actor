@@ -1,0 +1,14 @@
+{
+  "startUrls": [
+    {
+      "url": "https://example.com"
+    }
+  ],
+  "offerDescription": "We help small B2B teams turn public website research into clear lead briefs and personalized outbound drafts.",
+  "targetBuyer": "founder or growth lead",
+  "tone": "concise",
+  "language": "English",
+  "maxPagesPerSite": 2,
+  "maxCharsPerSite": 8000,
+  "includeFollowUp": true
+}

@@ -1,0 +1,15 @@
+{
+  "actorSpecification": 1,
+  "name": "website-lead-brief-generator",
+  "title": "Website Lead Brief + Outreach Generator",
+  "description": "Generate AI lead briefs, buying angles, subject lines, and cold email drafts from public website URLs.",
+  "readme": "../README.md",
+  "categories": ["AI", "MARKETING", "SEO_TOOLS"],
+  "version": "0.1",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}
