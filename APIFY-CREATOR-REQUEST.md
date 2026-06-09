@@ -1,6 +1,6 @@
 # Apify Creator / Developer Publishing Request
 
-Status: email sent to `support@apify.com` on 2026-06-10.
+Status: email sent to `support@apify.com` on 2026-06-10. Apify replied on 2026-06-10.
 
 ## Why This Was Needed
 
@@ -37,10 +37,23 @@ Thank you.
 
 ## Next Check
 
-After Apify replies or the feature flag changes:
+Apify support said Creator Plan is not required to publish and monetize Actors. Their reply said the key requirement is that the Apify profile must be public.
+
+API verification after the reply:
+
+- `PATCH /v2/users/me` and `PUT /v2/users/me` are not allowed; the official API endpoint only supports `OPTIONS,GET`.
+- Re-running `actor.update({ isPublic: true })` still returned: `Actor owner needs to have a public profile in order to publish the Actor.`
+
+This means the next step must happen in Apify Console UI:
+
+1. Log in to Apify Console.
+2. Open profile/account settings.
+3. Enable `Make profile publicly available`.
+4. Save the change.
+
+After the profile is public:
 
 1. Re-check `ACTORS_PUBLIC_DEVELOPER`.
 2. Confirm pay-per-event pricing still exists.
 3. Set the Actor public only if paid pricing is active.
 4. Verify the public URL resolves.
-
