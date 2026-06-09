@@ -73,6 +73,10 @@ MAX_OUTPUT_TOKENS=1400
 
 Compatibility aliases are also supported: `UPSTREAM_BASE_URL`, `UPSTREAM_API_KEY`, and `DEFAULT_MODEL`.
 
+If a provider gives only the root domain, such as `https://xcode.best`, the Actor normalizes it to the standard `/v1` API path.
+
+See [`examples/model-backed-sample.md`](examples/model-backed-sample.md) for a short sample generated from a public page.
+
 ## Monetization Fit
 
 This Actor is a practical pay-per-result tool:

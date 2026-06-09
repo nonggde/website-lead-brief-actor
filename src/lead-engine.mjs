@@ -28,6 +28,25 @@ function env(name, fallback = "") {
   return process.env[name] || fallback;
 }
 
+function normalizeApiBaseUrl(value) {
+  const stripped = String(value || "")
+    .trim()
+    .replace(/\/$/, "")
+    .replace(/\/chat\/completions$/, "");
+
+  try {
+    const parsed = new URL(stripped);
+    if (parsed.pathname === "/" || parsed.pathname === "") {
+      parsed.pathname = "/v1";
+      return parsed.href.replace(/\/$/, "");
+    }
+  } catch {
+    return stripped;
+  }
+
+  return stripped;
+}
+
 function isDryRun() {
   return String(env("DRY_RUN", "true")).toLowerCase() !== "false";
 }
@@ -408,7 +427,7 @@ function normalizeModelBrief(brief, input) {
 }
 
 async function modelLeadBrief({ input, site }) {
-  const baseUrl = env("LLM_BASE_URL", env("UPSTREAM_BASE_URL", "https://xcode.best/v1")).replace(/\/$/, "");
+  const baseUrl = normalizeApiBaseUrl(env("LLM_BASE_URL", env("UPSTREAM_BASE_URL", "https://xcode.best/v1")));
   const apiKey = env("LLM_API_KEY", env("UPSTREAM_API_KEY"));
   const model = env("LLM_MODEL", env("DEFAULT_MODEL", DEFAULT_MODEL));
   if (!apiKey) throw new Error("LLM_API_KEY is required when DRY_RUN=false.");
