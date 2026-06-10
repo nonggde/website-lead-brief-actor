@@ -4,6 +4,17 @@ Built by `city in the sky`.
 
 This Apify Actor turns public company websites into structured lead briefs and personalized outbound drafts. It is designed for sales teams, agencies, founders, and operators who need quick pre-call research without logging into private systems or scraping personal contact data.
 
+## Paid Delivery
+
+Need a reviewed result instead of running the Actor yourself?
+
+- Website lead briefs and outreach drafts: USD 9+ after scope confirmation.
+- Main service page: https://nonggde.github.io/city-in-the-sky-services/website-lead-briefs.html
+- Manual order guide: https://nonggde.github.io/city-in-the-sky-services/order.html
+- Related recurring offer: https://ko-fi.com/a13553776411gmailcom/tiers
+
+Public company websites only. Do not send logins, private dashboards, credentials, customer data, API keys, payment data, wallet secrets, KYC material, or regulated data.
+
 ## Source-Available, Not Free Resale
 
 This repository is public for evaluation, platform review, and portfolio proof. It is not free open-source software and it does not grant a commercial reuse license.
